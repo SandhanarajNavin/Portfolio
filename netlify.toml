@@ -1,14 +1,9 @@
-# Netlify configuration file for Sandhanaraj Navin's Portfolio
-
 [build]
-  # The directory containing the static HTML, CSS, and JS files.
-  # Since this is a pure static site, we publish the root directory.
-  publish = "."
+  command = "npm run build"
+  publish = ".next"
 
-[build.processing]
-  # Enable built-in optimizations
-  [build.processing.html]
-    pretty_urls = true
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
 
 # Define premium security headers for the site
 [[headers]]
